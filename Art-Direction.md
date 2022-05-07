@@ -1,4 +1,7 @@
 # Color Palette to use:
+Using the Pixel Game Jam official color palette
+![imagen](https://user-images.githubusercontent.com/105089264/167275133-e1d85048-71b6-45a7-ae55-55fd04ebf697.png)
+
 
 
 
