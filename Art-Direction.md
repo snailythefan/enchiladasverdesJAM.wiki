@@ -21,6 +21,7 @@
 # Animation
 ### Initial Planning
 ![imagen](https://user-images.githubusercontent.com/105089264/167274877-828c3f71-92ce-4ec6-8b5b-2773ec68d868.png)
+![](https://cdn.discordapp.com/attachments/972140028836851733/972579567132876880/gif002.gif)
 
 
 
