@@ -21,6 +21,11 @@ Layout
 
 ![imagen](https://user-images.githubusercontent.com/105089264/167274859-f41437b5-0aeb-42fd-b171-ff564493765c.png)
 
+Ending Screen
+
+![imagen](https://user-images.githubusercontent.com/105089264/167275761-3b0d1ec8-f9e0-46c0-8e85-62afb35fb0d3.png)
+
+
 ### Final Sprites
 
 ![imagen](https://user-images.githubusercontent.com/105089264/167275027-65f0802a-91a7-478b-b3fc-6f7fe43ab8f5.png)
