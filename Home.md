@@ -4,5 +4,6 @@ Here's the explanation for how the project is structured inside unity, and perha
 
 Index:
 1. Project name
-2. Unity Assets and arrangement
-3. Scenes
+2. Art Direction
+3. Unity Assets and arrangement
+4. Scenes
