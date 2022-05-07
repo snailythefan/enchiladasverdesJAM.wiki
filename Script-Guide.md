@@ -1,7 +1,9 @@
 # Script Writing Guide:
 ## Basics:
 Write your script, but also pls add a short description of what some of the stuff does inside a comment in the script.
+
 `//My code does this in this next line:`
+
 `public void HelloThere(){}`
 
 # Scripts used in the project guide:
