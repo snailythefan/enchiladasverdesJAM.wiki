@@ -5,6 +5,9 @@ Our Project is divided in 3 Scenes:
 - Has instructions
 - Transitions to Scene 2
 
+![image](https://user-images.githubusercontent.com/81387021/167266719-6c992145-f432-4a94-8afe-c7f0ab063769.png)
+
+
 ***
 
 
