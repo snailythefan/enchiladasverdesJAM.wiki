@@ -27,7 +27,7 @@ Example:
 # TextMeshPro:
 This folder shall not be touched since it is an import of the TextMeshPro package. Just let it be.
 
-#UI Assets:
+#UIAssets:
 In this folder we will upload all the sprites we will use for the UI.
 To make a sprite, import an image into the folder and in the inspector > Change it to Texture Type:  Sprite (2D and UI)
 
